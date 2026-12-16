@@ -11,7 +11,7 @@
 \</p>
 
 <p align="center">
-&#x20; \<a href="[https://github.com/idealbruno](https://github.com/idealbruno)">GitHub\</a> •
+&#x20; <a href="[https://github.com/idealbruno](https://github.com/idealbruno)"></a> •
 &#x20; \<a href="[https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)">LinkedIn\</a>
 \</p>
 
