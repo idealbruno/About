@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <title>Projeto | Previsão do Tempo - Bruno Rodrigues</title>
+    <link rel="stylesheet" href="previsao.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="header-actions">
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo noturno">
+                <i data-lucide="moon"></i>
+            </button>
+        </div>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="#projeto">Projeto</a>
+            <a href="#tecnologias">Tecnologias</a>
+            <a href="#aprendizado">Aprendizados</a>
+        </nav>
+
+        <a href="index.html" class="back-link">← Voltar ao portfólio</a>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-content">
+                <span class="tag">CASE DE DESENVOLVIMENTO</span>
+
+                <h1>Previsão do <span>Tempo</span></h1>
+
+                <p>
+                    Uma aplicação web desenvolvida para consultar informações
+                    meteorológicas em diferentes cidades, utilizando React,
+                    JavaScript e integração com a API OpenWeather.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projeto" class="primary-button">Conheça o projeto</a>
+                    <a href="https://idealbruno.github.io/Previsao-do-tempo-/" target="_blank" class="secondary-button">
+                        Ver GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="img/previsao.png" alt="Interface do projeto Previsão do Tempo">
+            </div>
+        </section>
+
+        <!-- SOBRE -->
+        <section class="section" id="projeto">
+            <span class="section-tag">01 — SOBRE O PROJETO</span>
+            <h2>Transformando dados em informação</h2>
+
+            <p>
+                O projeto Previsão do Tempo foi desenvolvido com o objetivo
+                de criar uma aplicação intuitiva, capaz de apresentar
+                informações meteorológicas de maneira organizada e acessível.
+
+                A aplicação permite pesquisar cidades e consultar dados
+                climáticos, como temperatura, sensação térmica, umidade,
+                pressão atmosférica e previsão para os próximos dias.
+            </p>
+        </section>
+
+        <!-- MOTIVAÇÃO E PLANEJAMENTO -->
+        <section class="section two-columns">
+
+            <article class="info-card">
+                <span class="number">02</span>
+                <h2>Motivação</h2>
+
+                <p>
+                    A motivação surgiu do meu interesse em desenvolver
+                    aplicações úteis e interativas, explorando a integração
+                    entre tecnologias front-end e serviços externos.
+
+                    Também busquei aprofundar meus conhecimentos em React,
+                    JavaScript e consumo de APIs.
+                </p>
+            </article>
+
+            <article class="info-card">
+                <span class="number">03</span>
+                <h2>Planejamento</h2>
+
+                <p>
+                    O planejamento envolveu a definição das funcionalidades
+                    principais, organização das informações meteorológicas
+                    e construção de uma interface simples para facilitar
+                    a pesquisa de cidades e a visualização dos resultados.
+                </p>
+            </article>
+
+        </section>
+
+        <!-- DECISÕES TÉCNICAS -->
+        <section class="section" id="tecnologias">
+            <span class="section-tag">04 — DESENVOLVIMENTO</span>
+            <h2>Decisões técnicas</h2>
+
+            <p>
+                Para desenvolver a aplicação, escolhi React e JavaScript
+                para construir a interface e controlar as funcionalidades.
+
+                A integração com a API OpenWeather foi realizada por meio
+                de requisições HTTP utilizando o método GET, recebendo
+                informações no formato JSON para apresentar os dados
+                meteorológicos na aplicação.
+            </p>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <span>⚛️</span>
+                    <h3>React</h3>
+                    <p>Construção da interface e organização em componentes.</p>
+                </div>
+
+                <div class="tech-card">
+                    <span>🟨</span>
+                    <h3>JavaScript</h3>
+                    <p>Lógica da aplicação e manipulação dos dados.</p>
+                </div>
+
+                <div class="tech-card">
+                    <span>🌐</span>
+                    <h3>HTTP / GET</h3>
+                    <p>Requisições para consultar informações meteorológicas.</p>
+                </div>
+
+                <div class="tech-card">
+                    <span>☁️</span>
+                    <h3>OpenWeather API</h3>
+                    <p>Fonte dos dados meteorológicos utilizados no projeto.</p>
+                </div>
+
+                <div class="tech-card">
+                    <span>{ }</span>
+                    <h3>JSON</h3>
+                    <p>Recebimento e manipulação dos dados retornados pela API.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- RESULTADO -->
+        <section class="section result-section">
+            <span class="section-tag">05 — RESULTADO</span>
+            <h2>Uma aplicação funcional e intuitiva</h2>
+
+            <p>
+                O resultado foi uma aplicação que permite consultar
+                informações meteorológicas de diferentes cidades,
+                apresentando os dados de forma organizada e facilitando
+                a compreensão das condições climáticas.
+            </p>
+
+            <div class="result-image">
+                <img src="img/tempo.png" alt="Resultado visual da aplicação">
+            </div>
+            <article class="content-section">
+                <a href="https://github.com/idealbruno/Previsao-do-tempo-" target="_blank" rel="noopener noreferrer"
+                    class="github-btn">
+                    Ver o código no GitHub
+                </a>
+            </article>
+        </section>
+
+        <!-- APRENDIZADOS -->
+        <section class="section" id="aprendizado">
+            <span class="section-tag">06 — APRENDIZADOS</span>
+            <h2>O que aprendi com esse projeto?</h2>
+
+            <p>
+                Durante o desenvolvimento, pude aprofundar meus conhecimentos
+                em React e JavaScript, entender melhor como funcionam as
+                requisições HTTP e trabalhar com dados recebidos de uma API.
+
+                Também desenvolvi minha capacidade de organizar informações,
+                estruturar componentes e solucionar problemas durante
+                a implementação.
+            </p>
+
+            <div class="learning-list">
+                <div>✓ Integração com APIs REST</div>
+                <div>✓ Requisições HTTP utilizando GET</div>
+                <div>✓ Manipulação de dados JSON</div>
+                <div>✓ Desenvolvimento com React</div>
+                <div>✓ Organização de componentes e interface</div>
+                <div>✓ HTML5 e CSS3</div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <h2>Bruno Rodrigues<span>.</span></h2>
+        <p>Transformando ideias em projetos funcionais.</p>
+        <a href="index.html">Voltar ao portfólio ↑</a>
+    </footer>
+</body>
+<script>
+    const portfolioThemeToggle = document.getElementById("theme-toggle");
+    const portfolioSavedTheme = localStorage.getItem("portfolio-theme");
+    if (portfolioSavedTheme === "dark") {
+        document.body.classList.add("dark-theme");
+    }
+    function updatePortfolioThemeIcon() {
+        const isDark = document.body.classList.contains("dark-theme");
+        portfolioThemeToggle.innerHTML = isDark
+            ? '<i data-lucide="sun"></i>'
+            : '<i data-lucide="moon"></i>';
+
+        portfolioThemeToggle.setAttribute(
+            "aria-label",
+            isDark ? "Ativar modo claro" : "Ativar modo noturno"
+        );
+
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+    }
+
+    portfolioThemeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-theme");
+
+        const isDark = document.body.classList.contains("dark-theme");
+        localStorage.setItem("portfolio-theme", isDark ? "dark" : "light");
+        updatePortfolioThemeIcon();
+    });
+
+    updatePortfolioThemeIcon();</script>
+
+</html>

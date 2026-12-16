@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bruno Rodrigues | Desenvolvedor Full Stack</title>
+    <meta name="description" content="Portfólio de Bruno Rodrigues, desenvolvedor Full Stack Júnior. Conheça meus projetos e habilidades.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body>
+    <header class="header">
+        <a href="#inicio" class="logo">BR<span>.</span></a>
+        <nav class="menu" id="menu" aria-label="Navegação principal">
+            <a href="#inicio" class="menu-link active" data-section="inicio">
+                <i data-lucide="house"></i>
+                <span data-pt="Início" data-en="Home">Início</span>
+            </a>
+
+            <a href="#projetos" class="menu-link" data-section="projetos">
+                <i data-lucide="grid-2x2"></i>
+                <span data-pt="Projetos" data-en="Projects">Projetos</span>
+            </a>
+
+            <a href="#sobre" class="menu-link" data-section="sobre">
+                <i data-lucide="user-round"></i>
+                <span data-pt="Sobre" data-en="About">Sobre</span>
+            </a>
+
+            <a href="#habilidades" class="menu-link" data-section="habilidades">
+                <i data-lucide="activity"></i>
+                <span data-pt="Habilidades" data-en="Skills">Habilidades</span>
+            </a>
+
+            <a href="#formacao" class="menu-link" data-section="formacao">
+                <i data-lucide="calendar-days"></i>
+                <span data-pt="Formação" data-en="Education">Formação</span>
+            </a>
+
+            <a href="#contato" class="menu-link" data-section="contato">
+                <i data-lucide="mail"></i>
+                <span data-pt="Contato" data-en="Contact">Contato</span>
+            </a>
+            <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Ativar modo noturno">
+                <i data-lucide="moon"></i>
+            </button>
+        </nav>
+        <div class="header-actions">
+            <a href="#contato" class="contact-button">
+                <i data-lucide="mail"></i>
+                <span data-pt="Vamos conversar" data-en="Let's talk">Vamos conversar</span>
+            </a>
+        </div>
+        <button class="mobile-menu" id="mobile-menu" type="button" aria-label="Abrir menu"
+            aria-controls="menu" aria-expanded="false">
+            <i data-lucide="menu"></i>
+        </button>
+    </header>
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-content">
+                <p class="greeting">
+                    <strong id="saudacao" data-pt="Olá," data-en="Hello,">Olá,</strong>
+                    <span data-pt="eu sou o" data-en="I'm">eu sou o</span>
+                </p>
+                <h1>
+                    Bruno <span class="highlight">Rodrigues</span>
+                </h1>
+
+                <h2 data-pt="Desenvolvedor Full Stack Júnior" data-en="Junior Full Stack Developer">
+                    Desenvolvedor Full Stack Júnior
+                </h2>
+
+                <p class="description"
+                    data-pt="Sou formado em Tecnologia em Jogos Digitais e Pós-Graduado em Desenvolvimento Full Stack. Tenho interesse em desenvolvimento web e gosto de transformar ideias em projetos funcionais."
+                    data-en="I have a degree in Digital Games Technology and a postgraduate qualification in Full Stack Development. I'm interested in web development and enjoy turning ideas into functional projects.">
+                    Sou formado em Tecnologia em Jogos Digitais e
+                    Pós-Graduado em Desenvolvimento Full Stack.
+                    Tenho interesse em desenvolvimento web e gosto
+                    de transformar ideias em projetos funcionais.
+                </p>
+
+                <p class="description"
+                    data-pt="Estou em busca da minha primeira oportunidade profissional na tecnologia, onde possa contribuir, aprender e evoluir como desenvolvedor."
+                    data-en="I'm looking for my first professional opportunity in technology, where I can contribute, learn and grow as a developer.">
+                    Estou em busca da minha primeira oportunidade
+                    profissional na tecnologia, onde possa contribuir,
+                    aprender e evoluir como desenvolvedor.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn primary">
+                        <span data-pt="Ver meus projetos" data-en="View my projects">Ver meus projetos</span>
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#contato" class="btn secondary">
+                        <span data-pt="Vamos conversar" data-en="Let's talk">Vamos conversar</span>
+                    </a>
+                </div>
+            </div>
+
+
+            <!-- FOTO -->
+            <div class="hero-image">
+                <div class="image-glow"></div>
+                <img src="img/brunocliente.jpg" alt="Bruno Rodrigues" class="profile-photo">
+            </div>
+        </section>
+
+        <section class="tools" id="habilidades">
+            <div class="tools-heading">
+                <h2>
+                    Ferramentas que <strong>utilizo</strong>
+                </h2>
+            </div>
+
+            <div class="tools-container">
+                <div class="tools-track">
+                    <div class="tool-card html">
+                        <i class="devicon-html5-plain"></i>
+                        <span>HTML5</span>
+                    </div>
+
+                    <div class="tool-card css">
+                        <i class="devicon-css3-plain"></i>
+                        <span>CSS3</span>
+                    </div>
+
+                    <div class="tool-card javascript">
+                        <i class="devicon-javascript-plain"></i>
+                        <span>JavaScript</span>
+                    </div>
+
+                    <div class="tool-card node">
+                        <i class="devicon-nodejs-plain"></i>
+                        <span>Node.js</span>
+                    </div>
+
+                    <div class="tool-card react">
+                        <i class="devicon-react-original"></i>
+                        <span>React</span>
+                    </div>
+
+                    <div class="tool-card python">
+                        <i class="devicon-python-plain"></i>
+                        <span>Python</span>
+                    </div>
+
+                    <div class="tool-card mysql">
+                        <i class="devicon-mysql-plain"></i>
+                        <span>MySQL</span>
+                    </div>
+
+                    <div class="tool-card git">
+                        <i class="devicon-git-plain"></i>
+                        <span>Git</span>
+                    </div>
+
+                    <div class="tool-card github">
+                        <i class="devicon-github-original"></i>
+                        <span>GitHub</span>
+                    </div>
+
+                    <div class="tool-card vscode">
+                        <i class="devicon-vscode-plain"></i>
+                        <span>VS Code</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOBRE MIM -->
+        <section class="section about">
+            <div class="section-heading" id="sobre">
+                <span class="eyebrow" data-pt="QUEM SOU EU" data-en="WHO AM I">QUEM SOU EU</span>
+                <h2 data-pt="Sobre mim" data-en="About me">Sobre mim</h2>
+            </div>
+            <div class="about-content">
+                <p data-pt="Sou profissional formado em Tecnologia em Jogos Digitais e Pós-Graduado em Desenvolvimento Full Stack. Minha trajetória acadêmica me proporcionou contato com diferentes tecnologias e áreas do desenvolvimento."
+                    data-en="I have a degree in Digital Games Technology and a postgraduate qualification in Full Stack Development. My academic journey introduced me to different technologies and areas of development.">
+                    Sou profissional formado em Tecnologia em Jogos Digitais
+                    e Pós-Graduado em Desenvolvimento Full Stack.
+                    Minha trajetória acadêmica me proporcionou contato
+                    com diferentes tecnologias e áreas do desenvolvimento.
+                </p>
+
+                <p data-pt="Gosto de aprender, resolver problemas e desenvolver soluções. Meu objetivo é conquistar minha primeira oportunidade na área e continuar evoluindo profissionalmente."
+                    data-en="I enjoy learning, solving problems and building solutions. My goal is to achieve my first opportunity in the field and continue growing professionally.">
+                    Gosto de aprender, resolver problemas e desenvolver
+                    soluções. Meu objetivo é conquistar minha primeira
+                    oportunidade na área e continuar evoluindo profissionalmente.
+                </p>
+            </div>
+        </section>
+
+        <section class="about-container">
+            <div class="about-header" id="projetos">
+                <span class="section-tag">PORTFÓLIO</span>
+                <h2>Alguns projetos realizados</h2>
+                <div class="social-links">
+                    <a href="https://github.com/idealbruno" target="_blank" rel="noopener noreferrer">
+                        <i data-lucide="github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="projeto-caixa">
+                <a href="portfolio.html" class="projeto-card">
+                    <div class="project-banner">
+                        <h2>Bruno Rodrigues<span class="dot">.</span>
+                        </h2>
+                        <h1 class="cardhtml">HTML5</h1>
+                        <h1 class="cardcss">CSS3</h1>
+                        <h1 class="cardjs">JS</h1>
+                        <h1 class="cardgit">GitHub</h1>
+                    </div>
+                </a>
+
+                <a href="cafe.html" class="projeto-card">
+                    <img src="img/cafecomleite.jpg" alt="coffee" />
+                    <div class="projeto-info">
+                        <h3>Cafeteria</h3>
+                    </div>
+                </a>
+
+                <a href="previsaodotempo.html" class="projeto-card">
+                    <img src="img/previsao.png" alt="previsao" />
+                    <div class="projeto-info">
+                        <h3>Previsão do Tempo</h3>
+                    </div>
+                </a>
+
+                <a href="pizza.html" class="projeto-card">
+                    <img src="img/peperonni.jpg" alt="pizza" />
+                    <div class="projeto-info">
+                        <h3>Pizzaria</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="section education">
+
+            <div class="section-heading" id="formacao">
+                <span class="eyebrow" data-pt="MINHA JORNADA" data-en="MY JOURNEY">MINHA JORNADA</span>
+                <h2 data-pt="Formação acadêmica" data-en="Education">Formação acadêmica</h2>
+            </div>
+
+            <div class="education-card">
+
+                <i data-lucide="graduation-cap"></i>
+
+                <div>
+                    <h3>Tecnologia em Jogos Digitais</h3>
+                    <p>Graduação concluída</p>
+                </div>
+
+            </div>
+
+            <div class="education-card">
+
+                <i data-lucide="book-open"></i>
+
+                <div>
+                    <h3>Pós-Graduação em Desenvolvimento Full Stack</h3>
+                    <p>Especialização concluída</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contato">
+            <div class="section-heading">
+                <span class="eyebrow" data-pt="FALE COMIGO" data-en="GET IN TOUCH">FALE COMIGO</span>
+                <h2 data-pt="Vamos conversar?" data-en="Let's talk?">Vamos conversar?</h2>
+
+                <p data-pt="Estou aberto a oportunidades e novos desafios na área de tecnologia."
+                    data-en="I'm open to opportunities and new challenges in technology.">
+                    Estou aberto a oportunidades e novos desafios na área de tecnologia.
+                </p>
+            </div>
+            <div class="email-card">
+                <i data-lucide="mail"></i>
+
+                <div class="email-info">
+                    <span>Me mande um e-mail</span>
+                    <a href="rodriguesbruno.dev@gmail.com">
+                        rodriguesbruno.dev@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/idealbruno" target="_blank" rel="noopener noreferrer">
+                    <i data-lucide="github"></i> GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/" target="_blank"
+                    rel="noopener noreferrer">
+                    <i data-lucide="linkedin"></i> LinkedIn
+                </a>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <h2>Bruno Rodrigues<span class="dot">.</span></h2>
+                    <p>Obrigado por ter visto até aqui! Me acompanhe nas redes para ver o que vem por aí.</p>
+                </div>
+
+                <div class="footer-socials">
+                    <a href="https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/" target="_blank"
+                        rel="noopener noreferrer" class="social-pill">
+                        <i class="devicon-linkedin-plain"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/idealbruno" target="_blank" rel="noopener noreferrer"
+                        class="social-pill">
+                        <i class="devicon-github-original"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#inicio">Início</a>
+                <a href="#projetos">Projetos</a>
+                <a href="#sobre">Sobre</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#formacao"></a>
+                <a href="#contato">Contato</a>
+            </nav>
+            <hr class="footer-divider">
+
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>© 2026 Bruno Rodrigues. Textos e imagens com todos os direitos reservados.</p>
+                    <p>HTML, CSS e JavaScript puros · código aberto sob a <a href="#">licença MIT</a></p>
+                </div>
+                <a href="#" class="back-to-top">Voltar ao topo ↑</a>
+            </div>
+        </div>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>

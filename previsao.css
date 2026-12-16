@@ -1,0 +1,396 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --portfolio-bg: #f6f3ea;
+    --portfolio-text: #0B138E;
+    --portfolio-surface: #ffffff;
+    --portfolio-border: #fffdd0;
+    --portfolio-accent: #0693a5;
+    --portfolio-muted: #555d7c;
+}
+
+body.dark-theme {
+    --portfolio-bg: #101321;
+    --portfolio-text: #f5f5ff;
+    --portfolio-surface: #1b2033;
+    --portfolio-border: #363c54;
+    --portfolio-accent: #ff805a;
+    --portfolio-muted: #b7bdd1;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--portfolio-border);
+    color: var(--portfolio-text);
+    padding: 60px 10%;
+    min-height: 100vh;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.header {
+    width: 100%;
+    padding: 22px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #252a35;
+    background: var(--portfolio-accent);
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a,
+footer a {
+    color: #b7bdd1;
+    text-decoration: none;
+    font-size: 17px;
+}
+
+nav a:hover,
+footer a:hover {
+    color: var(--portfolio-text);
+}
+
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid var(--portfolio-border);
+    border-radius: 50px;
+    background: wheat;
+    color: var(--portfolio-text);
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+.back-link,
+.primary-button,
+.secondary-button {
+    text-decoration: none;
+    padding: 11px 20px;
+    border-radius: 7px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.back-link,
+.primary-button,
+.secondary-button {
+    background: var(--portfolio-accent);
+    color: var(--portfolio-surface);
+}
+
+.secondary-button {
+    border: 1px solid #147fe5;
+    color: white;
+}
+
+.back-button:hover,
+.primary-button:hover {
+    background: #0864bd;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 580px;
+    padding: 90px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    background:
+    radial-gradient(circle at 80% 40%, #05234e 0%, transparent 40%), #0b0d12;
+}
+
+.tag,
+.section-tag {
+    color: var(--portfolio-accent);
+    font-size: 12px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: var(--portfolio-accent);
+}
+
+.hero-content p,
+.section>p,
+.info-card p {
+    color: var(--portfolio-accent);
+    font-size: 20px;
+    font-weight: 500
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.hero-image img {
+    width: 100%;
+    border-radius: 14px;
+    border: 1px solid #293d59;
+    box-shadow: 0 15px 50px #0008;
+}
+
+/* SEÇÕES */
+
+.section {
+    padding: 90px 10%;
+    max-width: 1450px;
+    margin: auto;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin: 15px 0 20px;
+}
+
+.section>p {
+    max-width: 900px;
+    color: var(--portfolio-accent);
+}
+
+/* MOTIVAÇÃO E PLANEJAMENTO */
+
+.two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.info-card {
+    padding: 35px;
+    border: 1px solid #29303d;
+    background: #11151e;
+    border-radius: 12px;
+}
+
+.info-card p {
+    color: var(--portfolio-muted)
+}
+
+.number {
+    color: var(--portfolio-accent);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* TECNOLOGIAS */
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.tech-card {
+    padding: 25px 15px;
+    background: #11151e;
+    border: 1px solid #29303d;
+    border-radius: 10px;
+    transition: .3s;
+}
+
+.tech-card:hover {
+    transform: translateY(-5px);
+    border-color: #168cff;
+}
+
+.tech-card span {
+    font-size: 27px;
+    color: #168cff;
+}
+
+.tech-card h3 {
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.tech-card p {
+    color: #d9dde4;
+    font-size: 12px;
+}
+
+/* RESULTADO */
+
+.result-section {
+    background: #10141d;
+    max-width: 100%;
+}
+
+.result-section>p {
+    margin-bottom: 30px;
+}
+
+.result-image {
+    max-width: 950px;
+    margin-top: 30px;
+}
+
+.result-image img {
+    width: 100%;
+    border-radius: 12px;
+    border: 1px solid #293d59;
+}
+
+/* APRENDIZADOS */
+
+.learning-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.learning-list div {
+    background: #11151e;
+    border: 1px solid #29303d;
+    padding: 17px;
+    border-radius: 8px;
+    color: #dce4f1;
+    font-size: 14px;
+}
+
+.github-btn {
+    display: block;
+    width: fit-content;
+    margin-top: 40px;
+    margin-bottom: 24px;
+    padding: 16px 32px;
+    background-color: #FF6B3D;
+    color: #0B138E;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 14px;
+    transition: transform 0.2s ease, filter 0.2s ease
+}
+
+.github-btn:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 55px 8%;
+    text-align: center;
+    border-top: 1px solid #252a35;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #2355ab;
+    margin-bottom: 15px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+    }
+
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        width: 100%;
+        order: 3;
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .back-button {
+        font-size: 11px;
+    }
+
+    .hero {
+        padding: 55px 6%;
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+    .two-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .learning-list {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .github-btn {
+        width: 100%;
+        text-align: center;
+        padding: 14px 24px;
+    }
+}
