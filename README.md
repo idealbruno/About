@@ -1,16 +1,16 @@
 # 🚀 Portfólio | Bruno Rodrigues
 
-\<p align="center">
+<p align="center">
 &#x20; \<img src="img/brunocliente.jpg" width="150" alt="Bruno Rodrigues">
 \</p>
 
-\<h2 align="center">Bruno Rodrigues\</h2>
+<h2 align="center">Bruno Rodrigues\</h2>
 
-\<p align="center">
+<p align="center">
 &#x20; Desenvolvedor Full Stack Júnior
 \</p>
 
-\<p align="center">
+<p align="center">
 &#x20; \<a href="[https://github.com/idealbruno](https://github.com/idealbruno)">GitHub\</a> •
 &#x20; \<a href="[https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)">LinkedIn\</a>
 \</p>
