@@ -57,7 +57,6 @@ As principais tecnologias e ferramentas utilizadas no desenvolvimento foram:
 - Menu de navegação entre as seções.
 - Menu responsivo para dispositivos móveis.
 - Alternância entre temas claro e escuro.
-- Opção de idioma português e inglês.
 - Apresentação das tecnologias e ferramentas utilizadas.
 - Seção sobre minha trajetória profissional.
 - Galeria de projetos desenvolvidos.
@@ -145,6 +144,6 @@ Gosto de aprender novas tecnologias, resolver problemas e transformar ideias em 
 
 ---
 
-\<p align="center">   Desenvolvido com dedicação por Bruno Rodrigues ❤️ \</p>
+<p align="center">   Desenvolvido com dedicação por Bruno Rodrigues ❤️ </p>
 
-\<p align="center">   © 2026 Bruno Rodrigues \</p>
+<p align="center">   © 2026 Bruno Rodrigues </p>
