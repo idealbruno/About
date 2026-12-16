@@ -7,7 +7,7 @@
 <h2 align="center">Bruno Rodrigues</h2>
 
 <p align="center">
-&#x20; Desenvolvedor Full Stack Júnior
+&#x20; Desenvolvedor Full Stack Júnior 🖥️
 </p>
 
 <p align="center">
@@ -144,6 +144,6 @@ Gosto de aprender novas tecnologias, resolver problemas e transformar ideias em 
 
 ---
 
-<p align="center">   Desenvolvido com dedicação por Bruno Rodrigues ❤️ </p>
+<p align="center">   Desenvolvido com dedicação por Bruno Rodrigues 🖥️ </p>
 
 <p align="center">   © 2026 Bruno Rodrigues </p>
