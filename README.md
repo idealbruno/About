@@ -4,7 +4,7 @@
 
 <p align="center"> 
 
-&#x30; <img src="img/brunocliente.jpg" width="150" alt="Bruno Rodrigues"> 
+&#x20; <img src="img/brunocliente.jpg" width="120" alt="Bruno Rodrigues"> 
 
 </p> 
 
