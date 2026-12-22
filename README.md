@@ -4,7 +4,7 @@
 
 <p align="center"> 
 
-&#x20; <img src="img/brunocliente.jpg" width="120" alt="Bruno Rodrigues"> 
+&#x20; <img src="img/brunocliente.jpg" width="160" alt="Bruno Rodrigues"> 
 
 </p> 
 
@@ -22,9 +22,9 @@
 
   
 
-<p align="center">  • 
+<p align="center">  
 
-&#x20; <a href="[https://idealbruno.github.io/About/)">GitHub Portfólio</a> • 
+&#x20; <a href="[https://idealbruno.github.io/About/)">GitHub Portfólio</a> 
 
 &#x20; <a href="[https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)">LinkedIn<a> 
 
