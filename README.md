@@ -22,7 +22,7 @@
 
   
 
-<p align="center"> 
+<p align="center">  • 
 
 &#x20; <a href="[https://idealbruno.github.io/About/)">GitHub Portfólio</a> • 
 
