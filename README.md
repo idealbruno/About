@@ -251,5 +251,5 @@ Gosto de aprender novas tecnologias, resolver problemas e transformar ideias em 
 
 ## 🚀 Como executar o projeto 
 
-https://idealbruno.github.io/About/
+Github: https://idealbruno.github.io/About/
   
