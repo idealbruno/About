@@ -20,7 +20,7 @@
       <img src="https://e7.pngegg.com/pngimages/914/758/png-clipart-computer-icons-logo-github-github-logo-logo-computer-program-thumbnail.png" width="35" alt="Github" />
     </a>
     <a href="https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHjmoV2-8Ydu8enCcPvf49x8qr-7L1sGju0F8j2CCk2-2vMOOQ85hjHY8&s=10" width="35" alt="Likedin" />
+      <img src="[https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHjmoV2-8Ydu8enCcPvf49x8qr-7L1sGju0F8j2CCk2-2vMOOQ85hjHY8&s=10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS4esFq-JxDgVIbmOT-aOiowzRO14Wn0gE3SjtoqOqkOKZxqjpHHXgih3pt&s=10)" width="35" alt="Likedin" />
     </a>
   </p>
   
