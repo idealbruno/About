@@ -19,10 +19,10 @@
   
   <p align="center">
     <a href="https://github.com/idealbruno">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KadvkPDofXD6c0L6jyo_XPYR5LhxhIzZn3dxFmH-TQ&s=10" width="30" alt="" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3KadvkPDofXD6c0L6jyo_XPYR5LhxhIzZn3dxFmH-TQ&s=10" width="15" alt="" />
     </a>
     <a href="https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306">
-      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHjmoV2-8Ydu8enCcPvf49x8qr-7L1sGju0F8j2CCk2-2vMOOQ85hjHY8&s=10" width="30" alt="" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHjmoV2-8Ydu8enCcPvf49x8qr-7L1sGju0F8j2CCk2-2vMOOQ85hjHY8&s=10" width="15" alt="" />
     </a>
   </p>
   
