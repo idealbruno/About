@@ -11,9 +11,7 @@
 <h2 align="center">Bruno Rodrigues</h2> 
 
 <p align="center"> 
-
 &#x20; Desenvolvedor Júnior 🖥️ 
-
 </p> 
 
   
