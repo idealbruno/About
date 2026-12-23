@@ -8,7 +8,7 @@
 
   
 
-<h2 align="center">Bruno Rodrigues</h2> 
+<h1 align="center">Bruno Rodrigues</h1> 
 
 <p align="center"> 
 
