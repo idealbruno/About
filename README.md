@@ -1,7 +1,6 @@
-<p align="center">
+
 # 🚀 Portfólio | Bruno Rodrigues 
-</p>
-  
+
 
 <p align="center"> 
 &#x20; <img src="img/brunocliente.jpg" width="150" alt="Bruno Rodrigues"> 
