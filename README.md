@@ -22,8 +22,8 @@
 
 <p align="center">  
 
-[[GitHub](https://github.com/idealbruno)
-[[LinkedIn](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)
+[GitHub](https://github.com/idealbruno)
+[LinkedIn](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)
 
 
 </p> 
