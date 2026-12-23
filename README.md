@@ -17,12 +17,14 @@
 </p> 
 
   
-
-<p align="center">
-[![GitHub](https://shields.io)](https://github.com/idealbruno)
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)
-</p> 
-
+  <p>
+    <a href="https://github.com/idealbruno">
+      <img src="https://shields.io" alt="GitHub" />
+    </a>
+    <a href="https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/">
+      <img src="https://shields.io" alt="LinkedIn" />
+    </a>
+  </p>
   
 
 --- 
