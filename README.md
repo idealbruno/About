@@ -21,8 +21,8 @@
   
 
 <p align="center">  
-GitHub: (https://github.com/idealbruno)
-LinkedIn: (https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)
+[![GitHub](https://shields.io)](https://github.com/idealbruno)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)
 </p> 
 
   
