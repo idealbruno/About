@@ -22,7 +22,7 @@
 
 <p align="center">  
 
-&#x20; <a href="[https://idealbruno.github.io/About/)">GitHub Portfólio</a> 
+&#x20; <a href="[https://idealbruno.github.io/About/)">GitHub https://github.com/idealbruno</a> 
 
 &#x20; <a href="[https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/](https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/)">LinkedIn<a> 
 
