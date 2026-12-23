@@ -2,17 +2,15 @@
 
   
 
-<p align="center">
+<p align="center"> 
 
-&#x20; <img src="img/brunocliente.jpg" width="160" alt="Bruno Rodrigues"> 
+&#x20; <img src="img/brunocliente.jpg" width="150" alt="Bruno Rodrigues"> 
 
 </p> 
 
   
 
 <h2 align="center">Bruno Rodrigues</h2> 
-
-  
 
 <p align="center"> 
 
