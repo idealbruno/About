@@ -17,7 +17,7 @@
 </p> 
 
   
-  <p>
+  <p align=""center>
     <a href="https://github.com/idealbruno">
       <img src="https://shields.io" alt="GitHub" />
     </a>
