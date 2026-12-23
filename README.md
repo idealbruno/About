@@ -1,5 +1,6 @@
+<p align="center">
 # 🚀 Portfólio | Bruno Rodrigues 
-
+</p>
   
 
 <p align="center"> 
