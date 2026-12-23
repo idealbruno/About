@@ -19,7 +19,7 @@
   
   <p align="center">
     <a href="https://github.com/idealbruno">
-      <img src="https://shields.io" alt="GitHub" />
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfOp7deKfcJIFL221PVKFKESo0-xpG2VpDmM1BPfKpGbbz2SyutDmFyEE&s=10" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/bruno-ramos-rodrigues-7b200b306/">
       <img src="https://shields.io" alt="LinkedIn" />
