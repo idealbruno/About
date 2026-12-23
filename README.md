@@ -16,7 +16,7 @@
 
 <p align="center"> 
 
-&#x80; Desenvolvedor Júnior 🖥️ 
+&#x20; Desenvolvedor Júnior 🖥️ 
 
 </p> 
 
